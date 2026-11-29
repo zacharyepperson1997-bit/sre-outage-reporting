@@ -2,9 +2,10 @@
   "active": {
     "2026-11-29-0682": {
       "alerted": false,
+      "first_missing_at": "2026-11-29T22:20:24+00:00",
       "first_seen_at": "2026-11-29T15:53:40+00:00",
       "last_customers_out": 1,
-      "missing_polls": 0,
+      "missing_polls": 1,
       "outageRecID": "2026-11-29-0682",
       "outageStartTime": "2026-11-29T07:57:02-05:00"
     }
