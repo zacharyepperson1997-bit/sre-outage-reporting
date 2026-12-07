@@ -18,11 +18,108 @@
     },
     "2026-12-06-0098": {
       "alerted": false,
+      "first_missing_at": "2026-12-07T03:55:58+00:00",
       "first_seen_at": "2026-12-06T22:55:17+00:00",
       "last_customers_out": 29,
-      "missing_polls": 0,
+      "missing_polls": 1,
       "outageRecID": "2026-12-06-0098",
       "outageStartTime": "2026-12-06T17:24:17-05:00"
+    },
+    "2026-12-06-0101": {
+      "alerted": false,
+      "first_seen_at": "2026-12-07T03:55:58+00:00",
+      "last_customers_out": 1,
+      "missing_polls": 0,
+      "outageRecID": "2026-12-06-0101",
+      "outageStartTime": "2026-12-06T21:02:20-05:00"
+    },
+    "2026-12-06-0102": {
+      "alerted": false,
+      "first_seen_at": "2026-12-07T03:55:58+00:00",
+      "last_customers_out": 1,
+      "missing_polls": 0,
+      "outageRecID": "2026-12-06-0102",
+      "outageStartTime": "2026-12-06T21:24:30.3070000-05:00"
+    },
+    "2026-12-06-0103": {
+      "alerted": false,
+      "first_seen_at": "2026-12-07T03:55:58+00:00",
+      "last_customers_out": 1,
+      "missing_polls": 0,
+      "outageRecID": "2026-12-06-0103",
+      "outageStartTime": "2026-12-06T22:07:44-05:00"
+    },
+    "2026-12-06-0104": {
+      "alerted": false,
+      "first_seen_at": "2026-12-07T03:55:58+00:00",
+      "last_customers_out": 1,
+      "missing_polls": 0,
+      "outageRecID": "2026-12-06-0104",
+      "outageStartTime": "2026-12-06T22:27:14-05:00"
+    },
+    "2026-12-06-0105": {
+      "alerted": false,
+      "first_seen_at": "2026-12-07T03:55:58+00:00",
+      "last_customers_out": 24,
+      "missing_polls": 0,
+      "outageRecID": "2026-12-06-0105",
+      "outageStartTime": "2026-12-06T22:31:18-05:00"
+    },
+    "2026-12-06-0106": {
+      "alerted": false,
+      "first_seen_at": "2026-12-07T03:55:58+00:00",
+      "last_customers_out": 3,
+      "missing_polls": 0,
+      "outageRecID": "2026-12-06-0106",
+      "outageStartTime": "2026-12-06T22:32:41.3870000-05:00"
+    },
+    "2026-12-06-0107": {
+      "alerted": false,
+      "first_seen_at": "2026-12-07T03:55:58+00:00",
+      "last_customers_out": 21,
+      "missing_polls": 0,
+      "outageRecID": "2026-12-06-0107",
+      "outageStartTime": "2026-12-06T22:36:59-05:00"
+    },
+    "2026-12-06-0108": {
+      "alerted": false,
+      "first_seen_at": "2026-12-07T03:55:58+00:00",
+      "last_customers_out": 9,
+      "missing_polls": 0,
+      "outageRecID": "2026-12-06-0108",
+      "outageStartTime": "2026-12-06T22:36:45-05:00"
+    },
+    "2026-12-06-0109": {
+      "alerted": false,
+      "first_seen_at": "2026-12-07T03:55:58+00:00",
+      "last_customers_out": 25,
+      "missing_polls": 0,
+      "outageRecID": "2026-12-06-0109",
+      "outageStartTime": "2026-12-06T22:41:16-05:00"
+    },
+    "2026-12-06-0110": {
+      "alerted": false,
+      "first_seen_at": "2026-12-07T03:55:58+00:00",
+      "last_customers_out": 2,
+      "missing_polls": 0,
+      "outageRecID": "2026-12-06-0110",
+      "outageStartTime": "2026-12-06T22:41:16-05:00"
+    },
+    "2026-12-06-0111": {
+      "alerted": false,
+      "first_seen_at": "2026-12-07T03:55:58+00:00",
+      "last_customers_out": 2,
+      "missing_polls": 0,
+      "outageRecID": "2026-12-06-0111",
+      "outageStartTime": "2026-12-06T22:41:23-05:00"
+    },
+    "2026-12-06-0112": {
+      "alerted": false,
+      "first_seen_at": "2026-12-07T03:55:58+00:00",
+      "last_customers_out": 69,
+      "missing_polls": 0,
+      "outageRecID": "2026-12-06-0112",
+      "outageStartTime": "2026-12-06T22:49:28-05:00"
     }
   },
   "restored": {
