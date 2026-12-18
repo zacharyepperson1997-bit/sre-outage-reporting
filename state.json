@@ -1,19 +1,11 @@
 {
   "active": {
-    "2026-12-17-0354": {
-      "alerted": false,
-      "first_missing_at": "2026-12-17T23:10:07+00:00",
-      "first_seen_at": "2026-12-17T19:51:31+00:00",
-      "last_customers_out": 5,
-      "missing_polls": 1,
-      "outageRecID": "2026-12-17-0354",
-      "outageStartTime": "2026-12-17T13:13:45-05:00"
-    },
     "2026-12-17-0358": {
       "alerted": false,
+      "first_missing_at": "2026-12-18T02:15:31+00:00",
       "first_seen_at": "2026-12-17T23:10:07+00:00",
       "last_customers_out": 3,
-      "missing_polls": 0,
+      "missing_polls": 1,
       "outageRecID": "2026-12-17-0358",
       "outageStartTime": "2026-12-17T17:22:56-05:00"
     }
@@ -192,6 +184,9 @@
     },
     "2026-12-17-0352": {
       "restored_at": "2026-12-17T23:10:07+00:00"
+    },
+    "2026-12-17-0354": {
+      "restored_at": "2026-12-18T02:15:31+00:00"
     }
   }
 }
