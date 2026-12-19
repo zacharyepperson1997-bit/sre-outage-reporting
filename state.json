@@ -1,14 +1,5 @@
 {
   "active": {
-    "2026-12-19-0371": {
-      "alerted": false,
-      "first_missing_at": "2026-12-19T17:51:07+00:00",
-      "first_seen_at": "2026-12-19T13:35:22+00:00",
-      "last_customers_out": 1,
-      "missing_polls": 1,
-      "outageRecID": "2026-12-19-0371",
-      "outageStartTime": "2026-12-19T07:25:02-05:00"
-    },
     "2026-12-19-0373": {
       "alerted": false,
       "first_seen_at": "2026-12-19T17:51:07+00:00",
@@ -16,6 +7,14 @@
       "missing_polls": 0,
       "outageRecID": "2026-12-19-0373",
       "outageStartTime": "2026-12-19T11:08:18-05:00"
+    },
+    "2026-12-19-0374": {
+      "alerted": false,
+      "first_seen_at": "2026-12-19T20:36:56+00:00",
+      "last_customers_out": 1,
+      "missing_polls": 0,
+      "outageRecID": "2026-12-19-0374",
+      "outageStartTime": "2026-12-19T15:17:39.5100000-05:00"
     }
   },
   "restored": {
@@ -198,6 +197,9 @@
     },
     "2026-12-17-0358": {
       "restored_at": "2026-12-18T08:22:32+00:00"
+    },
+    "2026-12-19-0371": {
+      "restored_at": "2026-12-19T20:36:56+00:00"
     }
   }
 }
