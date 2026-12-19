@@ -10,9 +10,10 @@
     },
     "2026-12-19-0374": {
       "alerted": false,
+      "first_missing_at": "2026-12-19T23:28:21+00:00",
       "first_seen_at": "2026-12-19T20:36:56+00:00",
       "last_customers_out": 1,
-      "missing_polls": 0,
+      "missing_polls": 1,
       "outageRecID": "2026-12-19-0374",
       "outageStartTime": "2026-12-19T15:17:39.5100000-05:00"
     }
