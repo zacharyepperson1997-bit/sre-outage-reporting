@@ -1,5 +1,14 @@
 {
-  "active": {},
+  "active": {
+    "2026-12-20-0384": {
+      "alerted": false,
+      "first_seen_at": "2026-12-20T21:53:44+00:00",
+      "last_customers_out": 2,
+      "missing_polls": 0,
+      "outageRecID": "2026-12-20-0384",
+      "outageStartTime": "2026-12-20T15:35:58-05:00"
+    }
+  },
   "restored": {
     "2026-11-19-0508": {
       "restored_at": "2026-11-20T11:29:33+00:00"
