@@ -2,11 +2,20 @@
   "active": {
     "2026-12-30-0508": {
       "alerted": false,
+      "first_missing_at": "2026-12-31T03:22:51+00:00",
       "first_seen_at": "2026-12-30T22:56:21+00:00",
       "last_customers_out": 78,
-      "missing_polls": 0,
+      "missing_polls": 1,
       "outageRecID": "2026-12-30-0508",
       "outageStartTime": "2026-12-30T17:43:18-05:00"
+    },
+    "2026-12-30-0510": {
+      "alerted": false,
+      "first_seen_at": "2026-12-31T03:22:51+00:00",
+      "last_customers_out": 1,
+      "missing_polls": 0,
+      "outageRecID": "2026-12-30-0510",
+      "outageStartTime": "2026-12-30T22:19:38.4970000-05:00"
     }
   },
   "restored": {
